@@ -15,6 +15,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v4.2.5 | [`v4.2.5`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/tree/v4.2.5) | [`2fceebb`](https://github.com/OctopusDeploy/create-release-action/commit/2fceebb1d9cc8624d726a77e2faf93948de6741d) | [`HARDENING.md`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/blob/v4.2.5/HARDENING.md) |
 | v4.2.6 | [`v4.2.6`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/tree/v4.2.6) | [`d01f523`](https://github.com/OctopusDeploy/create-release-action/commit/d01f523c3b9121a68f212f2f589fb00cb5709671) | [`HARDENING.md`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/blob/v4.2.6/HARDENING.md) |
 | v4.2.7 | [`v4.2.7`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/tree/v4.2.7) | [`8c532cc`](https://github.com/OctopusDeploy/create-release-action/commit/8c532ccb330c3964ea8729c35e4e232c46d1f77f) | [`HARDENING.md`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/blob/v4.2.7/HARDENING.md) |
+| v4.2.8 | [`v4.2.8`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/tree/v4.2.8) | [`a2ba5ed`](https://github.com/OctopusDeploy/create-release-action/commit/a2ba5ed9a6b641a537ab3f3ff83a82f38a6088d5) | [`HARDENING.md`](https://github.com/chainguard-actions/OctopusDeploy-create-release-action/blob/v4.2.8/HARDENING.md) |
 
 ## Privacy
 
